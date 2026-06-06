@@ -1,0 +1,15 @@
+{
+  "devDependencies": {
+    "chai-json-schema": "^1.5.1",
+    "cypress": "^15.16.0",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "vite": "^8.0.16"
+  },
+  "scripts": {
+    "cy:open": "cypress open"
+  },
+  "dependencies": {
+    "@cypress/schema-tools": "^4.7.10"
+  }
+}
